@@ -1,0 +1,96 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    margin: 0;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 20px auto;
+    background: #fff;
+    padding: 20px;
+}
+
+nav {
+    margin-bottom: 20px;
+}
+
+nav a {
+    margin-right: 15px;
+    color: #2c5aa0;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 10px;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 6px 8px;
+    text-align: left;
+}
+
+th {
+    background: #2c5aa0;
+    color: #fff;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input[type=text],
+select {
+    width: 100%;
+    max-width: 400px;
+    padding: 6px;
+}
+
+button,
+.buton {
+    background: #2c5aa0;
+    color: #fff;
+    border: none;
+    padding: 7px 14px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+form.inline {
+    display: inline;
+}
+
+.filtre label {
+    display: inline;
+    margin-right: 5px;
+}
+
+.filtre input,
+.filtre select {
+    width: auto;
+    margin-right: 10px;
+}
+
+.eroare {
+    background: #fdd;
+    border: 1px solid #c00;
+    color: #900;
+    padding: 8px;
+    margin: 10px 0;
+}
+
+.succes {
+    background: #dfd;
+    border: 1px solid #090;
+    color: #060;
+    padding: 8px;
+    margin: 10px 0;
+}
